@@ -1,0 +1,243 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6F74B2-03FD-76FD-B13F-3C187BD84D3D}|CQRS_Test\\CQRS_Test.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_test\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6F74B2-03FD-76FD-B13F-3C187BD84D3D}|CQRS_Test\\CQRS_Test.csproj|solutionrelative:cqrs_test\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\handlers\\getitemslisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\handlers\\getitemslisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\queries\\getallitemsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\queries\\getallitemsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\handlers\\getiembyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\handlers\\getiembyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\handlers\\deleteitemhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\handlers\\deleteitemhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\commands\\deleteitemcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\commands\\deleteitemcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\handlers\\insertitemhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\handlers\\insertitemhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_lib\\cqrs\\queries\\getitembyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEB50CEB-87F8-31D5-86FD-0F25109B761D}|CQRS_lib\\CQRS_lib.csproj|solutionrelative:cqrs_lib\\cqrs\\queries\\getitembyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6F74B2-03FD-76FD-B13F-3C187BD84D3D}|CQRS_Test\\CQRS_Test.csproj|c:\\users\\mega pc\\source\\repos\\cqrs_test\\cqrs_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6F74B2-03FD-76FD-B13F-3C187BD84D3D}|CQRS_Test\\CQRS_Test.csproj|solutionrelative:cqrs_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetIemByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\GetIemByIdHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Handlers\\GetIemByIdHandler.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\GetIemByIdHandler.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Handlers\\GetIemByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:03:20.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAllItemsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Queries\\GetAllItemsQuery.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Queries\\GetAllItemsQuery.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Queries\\GetAllItemsQuery.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Queries\\GetAllItemsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:02:58.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetItemsListHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\GetItemsListHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Handlers\\GetItemsListHandler.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\GetItemsListHandler.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Handlers\\GetItemsListHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:02:51.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_Test\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "CQRS_Test\\Controllers\\ItemsController.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_Test\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "CQRS_Test\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAuwG8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:13:17.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteItemHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\DeleteItemHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Handlers\\DeleteItemHandler.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\DeleteItemHandler.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Handlers\\DeleteItemHandler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:08:39.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteItemCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Commands\\DeleteItemCommand.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Commands\\DeleteItemCommand.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Commands\\DeleteItemCommand.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Commands\\DeleteItemCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:07:43.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InsertItemHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\InsertItemHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Handlers\\InsertItemHandler.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Handlers\\InsertItemHandler.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Handlers\\InsertItemHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:03:59.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetItemByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Queries\\GetItemByIdQuery.cs",
+              "RelativeDocumentMoniker": "CQRS_lib\\CQRS\\Queries\\GetItemByIdQuery.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_lib\\CQRS\\Queries\\GetItemByIdQuery.cs",
+              "RelativeToolTip": "CQRS_lib\\CQRS\\Queries\\GetItemByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:03:01.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_Test\\Program.cs",
+              "RelativeDocumentMoniker": "CQRS_Test\\Program.cs",
+              "ToolTip": "C:\\Users\\Mega Pc\\source\\repos\\CQRS_Test\\CQRS_Test\\Program.cs",
+              "RelativeToolTip": "CQRS_Test\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:06:07.499Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1905,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

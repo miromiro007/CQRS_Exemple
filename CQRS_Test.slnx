@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CQRS_lib/CQRS_lib.csproj" />
+  <Project Path="CQRS_Test/CQRS_Test.csproj" />
+</Solution>
